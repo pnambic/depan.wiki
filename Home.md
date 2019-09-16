@@ -2,4 +2,4 @@
 
 The DepAn Wiki is primarily targeted at engineering notes for DepAn.
 
-[DepAn's GitHub Pages](http://google.github.io/depan) is the primary repository for user targeted documentation.
+[DepAn's GitHub Pages](http://pnambic.github.io/depan) is the primary repository for user targeted documentation.
