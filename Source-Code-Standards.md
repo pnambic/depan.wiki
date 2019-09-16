@@ -5,7 +5,7 @@ _Coding Standards for the DepAn Project_
 
 This page codifies the standards for source code layout in the DepAn project.
 
-In general, DepAn follows the Google coding standards for Java. Unfortunately, that standards document is not published externally. This page repeats some of the basic issues, and identifies project specific standards.
+In general, DepAn follows the [Google coding standards for Java](https://google.github.io/styleguide/javaguide.html). This page repeats some of the basic issues, and identifies project specific standards.
 
 ## Details
 
@@ -17,9 +17,9 @@ New statement blocks should be indented two spaces more than their parent contex
 
 Folded lines should be indented four spaces more than their parent context.
 
-Keep semantic units together rather then filling each line.
+Keep semantic units together rather than filling each line.
 
-Tabs should never occur in the source code. All intendation uses space; and literal tabs for output should use the \t escape sequence.
+Tabs should never occur in the source code. All indentation uses space; and literal tabs for output should use the `\t` escape sequence.
 
 **Import Usage and Order**
 
@@ -37,7 +37,7 @@ Currently, there is no standard for the use of `import static`. If you are addin
 
 Do not add imports simply to satisfy `{@link}` references. Instead, use the fully-qualified class name if the only reference to the type is within an `{@link}` Javadoc tags.
 
-Eclipse user can import the `Tools/DepAn.importorder` file install these conventions.
+Eclipse users can import the `Tools/DepAn.importorder` file install these conventions.
 
 ## Naming Conventions
 ### Method Names
