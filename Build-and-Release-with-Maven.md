@@ -2,7 +2,7 @@
 
 DepAn’s build and release model for Maven follow the conventions of a **flat master** project organization.  This means that all Maven projects are siblings of one another in the same product directory.
 
-Several of the third party libraries need to be repackaged before the Eclipse framework can use them.  The preliminary build transforms these third party libraries and installs them into you local Maven repository (`~/.m2/repository`).  Once these libraries have been installed, this build step can be omitted if third party dependencies are unchanged.
+Several of the third party libraries need to be repackaged before the Eclipse framework can use them.  The preliminary build transforms these third party libraries and installs them into your local Maven repository (`~/.m2/repository`).  Once these libraries have been installed, this build step can be omitted if third party dependencies are unchanged.
 
 ```
 $ cd depan-library-master
